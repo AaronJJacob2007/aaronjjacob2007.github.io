@@ -78,3 +78,13 @@ footer>div a{font-size:14px;padding:10px 12px}
 .project-screen figcaption{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;color:#c9d4e5;font:12px/1.5 "DM Sans",sans-serif}
 .project-screen figcaption span{color:#efda9b;white-space:nowrap}
 @media(max-width:650px){.project-screen figcaption{font-size:12px;padding:14px;flex-wrap:wrap}.featured{display:block}.project-screen>a{min-height:44px}}
+
+/* Wide illustration for the newly featured Silent Signals project */
+.project-grid>article.wide-project{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;padding:12px}
+.project-grid>article.wide-project .project-screen{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.project-grid>article.wide-project .project-screen>a{background:#0b1931}
+.project-grid>article.wide-project .tile-copy{padding:30px 34px}
+.project-grid>article.wide-project .tile-copy h3{font-size:40px}
+.project-grid>article.wide-project .project-links{margin-top:23px}
+.project-grid>article.wide-project .project-screen figcaption a{color:#efda9b;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.project-grid>article.wide-project{grid-column:auto;display:block;padding:8px}.project-grid>article.wide-project .project-screen{display:block}.project-grid>article.wide-project .tile-copy{padding:24px 16px}}
