@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Silent Signals dashboard illustration</title>
+  <desc id="desc">Illustrative air quality and weather dashboard with example values and an hourly air quality trend. Values are visual examples, not live readings.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1931"/><stop offset="1" stop-color="#132c42"/></linearGradient>
+    <linearGradient id="good" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#76b9a0"/><stop offset="1" stop-color="#c5d99f"/></linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#b5c8bf" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <circle cx="1090" cy="100" r="250" fill="#8cb3a0" opacity=".06"/>
+  <rect x="0" y="0" width="1280" height="720" fill="url(#grid)"/>
+  <text x="72" y="80" fill="#d6c89d" font-family="Arial,sans-serif" font-size="18" letter-spacing="5">SILENT SIGNALS</text>
+  <text x="72" y="115" fill="#8fa49d" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">OUTDOOR CONDITIONS · ILLUSTRATIVE PREVIEW</text>
+  <rect x="930" y="52" width="276" height="48" rx="24" fill="#172f3b" stroke="#b1caad" stroke-opacity=".35"/>
+  <circle cx="958" cy="76" r="6" fill="#9bc2a6"/>
+  <text x="976" y="82" fill="#dce3d1" font-family="Arial,sans-serif" font-size="15">Mumbai, India</text>
+  <text x="72" y="190" fill="#eff0df" font-family="Georgia,serif" font-size="45">Know when to step outside.</text>
+  <text x="72" y="223" fill="#a8bbb1" font-family="Arial,sans-serif" font-size="16">Air quality and weather context, together in one view.</text>
+  <rect x="72" y="266" width="320" height="218" rx="10" fill="#12263a" stroke="#b5c8bf" stroke-opacity=".18"/>
+  <text x="100" y="307" fill="#aabbb2" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">CURRENT AIR QUALITY</text>
+  <text x="100" y="402" fill="#e8eedb" font-family="Georgia,serif" font-size="78">42</text>
+  <text x="100" y="440" fill="#a4cda9" font-family="Arial,sans-serif" font-size="18">Good · US AQI</text>
+  <rect x="100" y="458" width="254" height="5" rx="3" fill="url(#good)"/>
+  <rect x="416" y="266" width="374" height="100" rx="10" fill="#12263a" stroke="#b5c8bf" stroke-opacity=".18"/>
+  <text x="444" y="305" fill="#aabbb2" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">WEATHER</text>
+  <text x="444" y="348" fill="#eff0df" font-family="Georgia,serif" font-size="34">28°</text>
+  <text x="520" y="347" fill="#b5c8bf" font-family="Arial,sans-serif" font-size="15">Partly cloudy</text>
+  <rect x="416" y="384" width="374" height="100" rx="10" fill="#12263a" stroke="#b5c8bf" stroke-opacity=".18"/>
+  <text x="444" y="424" fill="#aabbb2" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">UV INDEX</text>
+  <text x="444" y="467" fill="#eff0df" font-family="Georgia,serif" font-size="34">3</text>
+  <text x="493" y="466" fill="#b5c8bf" font-family="Arial,sans-serif" font-size="15">Low · Normal precautions</text>
+  <rect x="814" y="266" width="392" height="218" rx="10" fill="#12263a" stroke="#b5c8bf" stroke-opacity=".18"/>
+  <text x="842" y="307" fill="#aabbb2" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">HOURLY AQI FORECAST</text>
+  <rect x="842" y="330" width="338" height="111" fill="url(#grid)"/>
+  <path d="M844 404 C884 391 897 367 928 379 S978 416 1006 393 S1057 355 1081 372 S1132 397 1178 352" fill="none" stroke="#a8c8a7" stroke-width="4" stroke-linecap="round"/>
+  <path d="M844 404 C884 391 897 367 928 379 S978 416 1006 393 S1057 355 1081 372 S1132 397 1178 352 L1178 441 L844 441Z" fill="#8eb8a333"/>
+  <text x="842" y="466" fill="#809a91" font-family="Arial,sans-serif" font-size="12">NOW</text>
+  <text x="1136" y="466" fill="#809a91" font-family="Arial,sans-serif" font-size="12">+12 HRS</text>
+  <rect x="72" y="510" width="1134" height="124" rx="10" fill="#dce5d2"/>
+  <circle cx="111" cy="552" r="17" fill="#a7c69f"/>
+  <path d="M103 552h16M111 544v16" stroke="#233b36" stroke-width="2"/>
+  <text x="145" y="551" fill="#3d5b4d" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">OUTDOOR GUIDANCE</text>
+  <text x="145" y="589" fill="#172d29" font-family="Georgia,serif" font-size="24">Conditions look comfortable for most outdoor activities.</text>
+  <text x="1170" y="606" text-anchor="end" fill="#62766c" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">SAMPLE VALUES</text>
+</svg>
